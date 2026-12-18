@@ -18,16 +18,19 @@
 
 \definecolor{venue}{RGB}{140,20,20}
 
-\titleformat{\section}{\normalfont\large\bfseries}{\thesection}{1em}{}[\titlerule]
-\titlespacing*{\section}{0pt}{12pt}{6pt}
+\providecommand{\cvheading}[1]{#1}
+\providecommand{\cvrulegap}{}
+\titleformat{\section}{\normalfont\large\bfseries}{\thesection}{1em}{\cvheading}[\cvrulegap\titlerule]
+\titlespacing*{\section}{0pt}{9pt}{5pt}
 
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{5pt}
-\setlist{nosep, leftmargin=*, itemsep=0pt, topsep=0pt, parsep=4pt}
+\setlength{\parskip}{4pt}
+\setlist{nosep, leftmargin=*, itemsep=0pt, topsep=0pt, parsep=3pt}
 
 \pagestyle{empty}
 
 \begin{document}
+\normalsize
 
 \begin{center}
 {\LARGE \textbf{Yicheng (Albert) Zhan}}\\[0.3em]
@@ -63,7 +66,7 @@ Meta Reality Labs (Supervisors: Dr. Yijing Fu and \href{https://scholar.google.c
 Huawei Technologies Research \& Development (UK) Ltd (Supervisor: \href{https://scholar.google.com/citations?user=fMmoHX0AAAAJ}{Dr. Arthur Moreau}) \hfill \textbf{London, United Kingdom}
 \begin{itemize}
 \item Researched feed-forward 3D reconstruction with Gaussian splatting and VGGT, prototyping in PyTorch and CUDA.
-\item Extended this to feed-forward 4D human generation with vision transformers.
+\item Generalized the pipeline to feed-forward 4D dynamic human generation using vision transformers.
 \end{itemize}
 
 \textbf{Research Assistant - Crime Linkage Analysis} \hfill \textbf{Jul. 2023 - Jan. 2025} \\
@@ -83,6 +86,7 @@ University of Leeds \hfill \textbf{Leeds, United Kingdom}
 \item \textbf{Yicheng Zhan}, Dong-Ha Shin, Seung-Hwan Baek, and Kaan Akşit. \textit{Complex-Valued Holographic Radiance Fields}. \mbox{\textcolor{venue}{\textbf{ACM Transactions on Graphics}}} \textit{(Presented at SIGGRAPH 2026 and highlighted at Graphics4Science Workshop)} (\href{https://complightlab.com/publications/complex_valued_holographic_radiance_fields/}{Web})
 \item \textbf{Yicheng Zhan}, Liang Shi, Wojciech Matusik, Qi Sun, and Kaan Akşit. \textit{Configurable Holography: Towards Display and Scene Adaptation}. \mbox{\textcolor{venue}{\textbf{ArXiv Preprint 2024}}} \textit{(In preparation)} (\href{https://arxiv.org/abs/2405.01558}{Web})
 \item \textbf{Yicheng Zhan}, Koray Kavaklı, Hakan Urey, Qi Sun, and Kaan Akşit. \textit{AutoColor: Learned Light Power Control for Multi-Color Holograms}. \mbox{\textcolor{venue}{\textbf{SPIE VR/AR/MR 2024}}} (\href{https://complightlab.com/autocolor_/}{Web})
+\item Jin-Hyeong Park, \textbf{Yicheng Zhan}, and Kaan Akşit. \textit{Double-Phase Hologram Steganography using Keyed Gabor Splatting Representations}. \mbox{\textcolor{venue}{\textbf{Optics Letters 2027}}} (\href{https://complightlab.com/publications/holographic_steganography/}{Web})
 \item Haolong Wang, \textbf{Yicheng Zhan}, Kaan Akşit, and Simeng Qiu. \textit{Hologram Representation via Quadratic Phase Gaussian Splatting}. \mbox{\textcolor{venue}{\textbf{ACM SIGGRAPH ASIA 2026 Tech Comm.}}} (\href{https://gsmark36.github.io/complex-valued-quadratic-phase-gaussian/}{Web})
 \item Runze Cheng, \textbf{Yicheng Zhan}, Josef Spjut, and Kaan Akşit. \textit{Clustered Codebook Quantization for 2D Gaussian-based Image Compression}. \mbox{\textcolor{venue}{\textbf{ACM SIGGRAPH 2026 Posters}}} \textit{(Invited to Technical Paper Talk Panel)} (\href{https://complightlab.com/publications/clustercodebook2DGS/}{Web})
 \item Xiaoyue Fan, \textbf{Yicheng Zhan}, Amrita Mazumdar, and Kaan Akşit. \textit{Compressing Double-Phase Holograms using 2D Gaussians}. \mbox{\textcolor{venue}{\textbf{Eurographics 2026 Posters}}} (\href{https://complightlab.com/publications/compressing_double_phase_gs/}{Web})

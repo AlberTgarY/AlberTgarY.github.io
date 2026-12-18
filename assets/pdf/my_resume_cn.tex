@@ -1,0 +1,108 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[fontset=windows,scheme=plain]{ctex}
+\setmainfont{Times New Roman}
+\setCJKmainfont{SimSun}[BoldFont=Microsoft YaHei Bold, ItalicFont=KaiTi]
+% Chinese glyphs hang below the baseline where the English all-caps headings do not;
+% without this every section rule sits about 5pt lower and the CV runs onto a second page
+\newcommand{\cvheading}[1]{\raisebox{0pt}[\height][0pt]{#1}}
+% the section rule follows a Chinese heading with an extra \parskip; take it back out
+\newcommand{\cvrulegap}{\vspace{-\parskip}}
+% Chinese reads best with more leading than English: a touch smaller type, looser lines
+\renewcommand{\normalsize}{\fontsize{9}{12.25}\selectfont}
+\usepackage[margin=0.3in]{geometry}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{fontawesome5}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{parskip}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    urlcolor=blue,
+    citecolor=blue
+}
+
+\definecolor{venue}{RGB}{140,20,20}
+
+\providecommand{\cvheading}[1]{#1}
+\providecommand{\cvrulegap}{}
+\titleformat{\section}{\normalfont\large\bfseries}{\thesection}{1em}{\cvheading}[\cvrulegap\titlerule]
+\titlespacing*{\section}{0pt}{9pt}{5pt}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlist{nosep, leftmargin=*, itemsep=0pt, topsep=0pt, parsep=3pt}
+
+\pagestyle{empty}
+
+\begin{document}
+\normalsize
+
+\begin{center}
+{\LARGE \textbf{战弈诚}}\\[0.3em]
+\faEnvelope~yicheng\_zhan2001@outlook.com \enspace\textcolor{gray}{\textbar}\enspace \faGraduationCap~\href{https://scholar.google.com/citations?user=x2ptSYUAAAAJ}{谷歌学术} \enspace\textcolor{gray}{\textbar}\enspace \faGithub~\href{https://github.com/AlberTgarY}{GitHub} \enspace\textcolor{gray}{\textbar}\enspace \faGlobe~\href{https://albertgary.github.io/}{个人主页}
+\end{center}
+
+\section*{教育背景}
+\textbf{博士研究生（三年级）} \hfill \textbf{2024.01 -- 至今} \\
+\textbf{伦敦大学学院（UCL）计算光学实验室}（导师：\href{https://www.kaanaksit.com/}{Kaan Akşit} 副教授） \hfill \textbf{英国，伦敦}\begin{itemize}
+\item \textbf{研究方向}：计算机视觉、计算机图形学、计算成像、增强现实。
+\item \textbf{博士论文}：面向下一代增强现实与计算显示的先进算法。
+\end{itemize}
+
+\textbf{理学硕士，计算机图形学、视觉与成像} \hfill \textbf{2021.09 -- 2022.09} \\
+\textbf{伦敦大学学院（UCL）}（导师：\href{https://melinos.github.io/}{Melinos Averkiou} 副教授） \hfill \textbf{英国，伦敦}\begin{itemize}
+\item \textbf{毕业成绩}：一等优异（Distinction）\enspace\textcolor{gray}{\textbar}\enspace \textbf{毕业论文}：城市场景语义理解
+\end{itemize}
+
+\textbf{荣誉理学学士，软件工程与计算机科学} \hfill \textbf{2018.09 -- 2021.09} \\
+\textbf{伦敦国王学院（KCL）}（导师：\href{https://scholar.google.com/citations?user=xNr_IMUAAAAJ}{Jose Such} 教授） \hfill \textbf{英国，伦敦}\begin{itemize}
+\item \textbf{毕业成绩}：一等荣誉学位（First Class Honours）\enspace\textcolor{gray}{\textbar}\enspace \textbf{毕业论文}：Slackbot 安全性评估
+\end{itemize}
+
+\section*{工作经历}
+\textbf{研究科学家实习生 —— 面向 AR 显示的生成模型} \hfill \textbf{2026.03 -- 2026.10} \\
+Meta 现实实验室（Reality Labs）（导师：Yijing Fu 博士、\href{https://scholar.google.com/citations?user=s2uBMgkAAAAJ}{Changwon Jang} 博士） \hfill \textbf{美国，雷德蒙德}
+\begin{itemize}
+\item 训练单步流匹配（flow matching）模型，生成偏振、光谱与波动光学效应，速度较物理渲染提升 4000 倍。
+\item 在 32 块 A100 GPU 上实现类别条件的干涉与衍射生成，并在显示原型上完成验证，论文投稿中。
+\end{itemize}
+
+\textbf{研究科学家实习生 —— 三维重建} \hfill \textbf{2025.04 -- 2025.09} \\
+华为技术研发（英国）有限公司（导师：\href{https://scholar.google.com/citations?user=fMmoHX0AAAAJ}{Arthur Moreau} 博士） \hfill \textbf{英国，伦敦}
+\begin{itemize}
+\item 研究基于高斯泼溅（Gaussian Splatting）与 VGGT 的前馈式三维重建，使用 PyTorch 与 CUDA 实现原型。
+\item 将该框架推广至基于视觉 Transformer 的前馈式四维动态人体生成。
+\end{itemize}
+
+\textbf{研究助理 —— 犯罪关联分析} \hfill \textbf{2023.07 -- 2025.01} \\
+帝国理工学院（导师：\href{https://www.doc.ic.ac.uk/~da04/}{Dalal Alrajeh} 副教授） \hfill \textbf{英国，伦敦}
+\begin{itemize}
+\item 针对稀疏行为数据设计孪生自编码器，融合地理与时间特征以关联系列犯罪。
+\item 在英国国家犯罪调查局（NCA）数据库上，AUC 较经典关联方法最高提升 9\%，以第一作者发表于 AAAI 2026。
+\end{itemize}
+
+\textbf{研究助理 —— 计算机视觉} \hfill \textbf{2023.04 -- 2023.12} \\
+利兹大学 \hfill \textbf{英国，利兹}
+
+\section*{学术论文}
+\begin{enumerate}[label={[\arabic*]}, leftmargin=*, before=\raggedright]
+\item \textbf{Yicheng Zhan}, Xiangjun Gao, Long Quan, and Kaan Akşit. \textit{Complex-Valued 2D Gaussian Representation for Computer-Generated Holography}. \mbox{\textcolor{venue}{\textbf{ECCV 2026}}}（\href{https://complightlab.com/publications/complex_valued_2d_gaussians/}{主页}）
+\item \textbf{Yicheng Zhan}, Fahim Ahmed, Amy Burrell, Matthew J. Tonkin, Sarah Galambos, Jessica Woodhams, and Dalal Alrajeh. \textit{Enhancing Binary Encoded Crime Linkage Analysis Using Siamese Network}. \mbox{\textcolor{venue}{\textbf{AAAI 2026}}}（\href{https://ojs.aaai.org/index.php/AAAI/article/view/41309}{主页}）
+\item \textbf{Yicheng Zhan}, Dong-Ha Shin, Seung-Hwan Baek, and Kaan Akşit. \textit{Complex-Valued Holographic Radiance Fields}. \mbox{\textcolor{venue}{\textbf{ACM Transactions on Graphics}}}（于 SIGGRAPH 2026 宣讲，并获 Graphics4Science 研讨会重点展示）（\href{https://complightlab.com/publications/complex_valued_holographic_radiance_fields/}{主页}）
+\item \textbf{Yicheng Zhan}, Liang Shi, Wojciech Matusik, Qi Sun, and Kaan Akşit. \textit{Configurable Holography: Towards Display and Scene Adaptation}. \mbox{\textcolor{venue}{\textbf{ArXiv Preprint 2024}}}（整理中）（\href{https://arxiv.org/abs/2405.01558}{主页}）
+\item \textbf{Yicheng Zhan}, Koray Kavaklı, Hakan Urey, Qi Sun, and Kaan Akşit. \textit{AutoColor: Learned Light Power Control for Multi-Color Holograms}. \mbox{\textcolor{venue}{\textbf{SPIE VR/AR/MR 2024}}}（\href{https://complightlab.com/autocolor_/}{主页}）
+\item Jin-Hyeong Park, \textbf{Yicheng Zhan}, and Kaan Akşit. \textit{Double-Phase Hologram Steganography using Keyed Gabor Splatting Representations}. \mbox{\textcolor{venue}{\textbf{Optics Letters 2027}}}（\href{https://complightlab.com/publications/holographic_steganography/}{主页}）
+\item Haolong Wang, \textbf{Yicheng Zhan}, Kaan Akşit, and Simeng Qiu. \textit{Hologram Representation via Quadratic Phase Gaussian Splatting}. \mbox{\textcolor{venue}{\textbf{ACM SIGGRAPH ASIA 2026 Tech Comm.}}}（\href{https://gsmark36.github.io/complex-valued-quadratic-phase-gaussian/}{主页}）
+\item Runze Cheng, \textbf{Yicheng Zhan}, Josef Spjut, and Kaan Akşit. \textit{Clustered Codebook Quantization for 2D Gaussian-based Image Compression}. \mbox{\textcolor{venue}{\textbf{ACM SIGGRAPH 2026 Posters}}}（受邀在技术论文环节作报告）（\href{https://complightlab.com/publications/clustercodebook2DGS/}{主页}）
+\item Xiaoyue Fan, \textbf{Yicheng Zhan}, Amrita Mazumdar, and Kaan Akşit. \textit{Compressing Double-Phase Holograms using 2D Gaussians}. \mbox{\textcolor{venue}{\textbf{Eurographics 2026 Posters}}}（\href{https://complightlab.com/publications/compressing_double_phase_gs/}{主页}）
+\item Zicong Peng, \textbf{Yicheng Zhan}, Josef Spjut, and Kaan Akşit. \textit{Assessing Learned Models for Phase-only Hologram Compression}. \mbox{\textcolor{venue}{\textbf{ACM SIGGRAPH 2025 Posters}}}（\href{https://complightlab.com/publications/assess_hologram_compression/}{主页}）
+\item Chuanjun Zheng, \textbf{Yicheng Zhan}, Liang Shi, Ozan Cakmakci and Kaan Akşit. \textit{Focal Surface Holographic Light Transport using Learned Spatially Adaptive Convolutions}. \mbox{\textcolor{venue}{\textbf{ACM SIGGRAPH ASIA 2024 Tech Comm.}}}（\href{https://complightlab.com/publications/focal_surface_light_transport/}{主页}）
+\end{enumerate}
+
+\section*{兴趣与技能}
+\textbf{爱好}：业余时间创作嘻哈音乐，已发行两张\href{https://albertgary.github.io/music/}{混音带}。 \hfill \textbf{语言}：英语（流利）、中文（母语）。
+
+\end{document}

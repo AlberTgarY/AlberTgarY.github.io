@@ -104,6 +104,12 @@ ninja.data = [{
           section: "News",},{id: "news-our-paper-hologram-representation-via-quadratic-phase-gaussian-splatting-is-accepted-at-acm-siggraph-asia-2026-technical-communications",
           title: 'Our paper Hologram Representation via Quadratic Phase Gaussian Splatting is accepted at ACM...',
           description: "",
+          section: "News",},{id: "news-our-paper-double-phase-hologram-steganography-using-keyed-gabor-splatting-representations-is-accepted-at-optics-letters",
+          title: 'Our paper Double-Phase Hologram Steganography using Keyed Gabor Splatting Representations is accepted at...',
+          description: "",
+          section: "News",},{id: "news-i-m-very-happy-to-present-an-invited-talk-titled-light-as-a-wave-representation-and-generation-for-prof-kristina-monakhova-s-computational-imaging-lab-at-cornell-university",
+          title: 'I’m very happy to present an invited talk titled “Light as a Wave:...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
