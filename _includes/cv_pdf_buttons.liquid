@@ -1,0 +1,36 @@
+{% comment %}
+  English and Chinese PDF CV buttons, as pills told apart by their text.
+  Used in the CV page title and under the profile picture on the about page.
+  cv: the CV page (page.cv_pdf, page.cv_pdf_cn); en_label, cn_label: the button texts.
+{% endcomment %}
+<span class="cv-pdf-buttons">
+  {% for lang in (1..2) %}
+    {% if lang == 1 %}
+      {% assign pdf = include.cv.cv_pdf -%}
+      {%- assign text = include.en_label -%}
+      {%- assign title = 'English CV (PDF)' -%}
+      {%- assign code = 'en' %}
+    {% else %}
+      {% assign pdf = include.cv.cv_pdf_cn -%}
+      {%- assign text = include.cn_label -%}
+      {%- assign title = '中文简历 (PDF)' -%}
+      {%- assign code = 'zh' %}
+    {% endif %}
+    {% if pdf %}
+      <a
+        class="cv-pdf-pill"
+        {% if pdf contains '://' %}
+          href="{{ pdf }}"
+        {% else %}
+          href="{{ pdf | prepend: 'assets/pdf/' | relative_url }}"
+        {% endif %}
+        target="_blank"
+        rel="noopener noreferrer"
+        title="{{ title }}"
+        hreflang="{{ code }}"
+      >
+        <i class="fa-regular fa-file-pdf"></i> <span lang="{{ code }}">{{ text }}</span>
+      </a>
+    {% endif %}
+  {% endfor %}
+</span>

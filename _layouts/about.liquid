@@ -150,18 +150,7 @@ layout: default
         {% assign cv_page = site.pages | where: 'layout', 'cv' | first %}
         {% if cv_page.cv_pdf %}
           <div class="profile-centered">
-            <a
-              class="profile-cv"
-              {% if cv_page.cv_pdf contains '://' %}
-                href="{{ cv_page.cv_pdf }}"
-              {% else %}
-                href="{{ cv_page.cv_pdf | prepend: 'assets/pdf/' | relative_url }}"
-              {% endif %}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <i class="fa-regular fa-file-lines"></i> Curriculum Vitae
-            </a>
+            {% include cv_pdf_buttons.liquid cv=cv_page en_label="Curriculum Vitae" cn_label="中文简历" %}
           </div>
         {% endif %}
       </div>

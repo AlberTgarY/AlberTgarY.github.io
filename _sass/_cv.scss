@@ -248,3 +248,59 @@ ul.timeline li::before {
      color: var(--global-text-color);
 }
 */
+
+// English and Chinese PDF CV buttons (_includes/cv_pdf_buttons.liquid): pills in the theme
+// color, the look of the about page's former Curriculum Vitae button
+.cv-pdf-buttons {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+a.cv-pdf-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.3rem 0.9rem;
+  border: 1px solid var(--global-theme-color);
+  border-radius: 999px;
+  color: var(--global-theme-color);
+  font-size: 0.85rem;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+
+  // the site styles bare spans with the text color; the label follows the pill instead
+  > span {
+    color: inherit;
+  }
+
+  &:hover {
+    background: var(--global-theme-color);
+    color: var(--global-bg-color);
+    text-decoration: none;
+  }
+}
+
+// under the profile picture on the about page: both pills on one row
+.profile-centered .cv-pdf-buttons {
+  flex-wrap: nowrap;
+  gap: 0.35rem;
+  margin-top: 0.35rem;
+
+  a.cv-pdf-pill {
+    gap: 0.4rem;
+    padding: 0.28rem 0.7rem;
+    font-size: 0.8rem;
+  }
+}
+
+// in the CV page title, level with the title text
+.cv-title-pdfs {
+  margin-top: 0.45rem;
+}

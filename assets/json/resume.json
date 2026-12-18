@@ -65,7 +65,7 @@
       "supervisorUrls": { "Dr. Arthur Moreau": "https://scholar.google.com/citations?user=fMmoHX0AAAAJ" },
       "description": [
         "Researched feed-forward 3D reconstruction with Gaussian splatting and VGGT, prototyping in PyTorch and CUDA.",
-        "Extended this to feed-forward 4D human generation with vision transformers."
+        "Generalized the pipeline to feed-forward 4D dynamic human generation using vision transformers."
       ]
     },
     {
@@ -156,6 +156,17 @@
   ],
   "certificates": [],
   "publications": [
+    {
+      "firstAuthor": "Jin-Hyeong Park",
+      "otherAuthors": "Yicheng Zhan, and Kaan Akşit",
+      "name": "Double-Phase Hologram Steganography using Keyed Gabor Splatting Representations",
+      "publisher": "Optics Letters 2027",
+      "releaseDate": "2027",
+      "releaseMonth": "01",
+      "url": "https://complightlab.com/publications/holographic_steganography/",
+      "summary": "Jin-Hyeong Park, Yicheng Zhan, and Kaan Akşit",
+      "status": ""
+    },
     {
       "firstAuthor": "Haolong Wang",
       "otherAuthors": "Yicheng Zhan, Kaan Akşit, and Simeng Qiu",
